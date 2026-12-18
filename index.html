@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de" data-theme="dark" data-accent="volt">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Leben</title>
+    <meta name="description" content="Training, Ernährung, Schlaf und persönliche Entwicklung" />
+    <meta name="theme-color" content="#0a0d14" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Leben" />
+    <meta name="application-name" content="Leben" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="robots" content="noindex" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/leben-favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="icons/leben-favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="icons/leben-favicon-48.png" sizes="48x48" type="image/png" />
+    <link rel="icon" href="icons/leben-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="icons/leben-apple-180.png" />
+    <link rel="preload" href="fonts/inter-400.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="fonts/inter-600.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="fonts/inter-display-600.woff" as="font" type="font/woff" crossorigin />
+    <link rel="stylesheet" href="assets/app-62e786f085.css" />
+    <style>
+      html { background: #0a0d14; color: #f2f4f8; }
+      html[data-theme='light'] { background: #f2f3f6; color: #11141a; }
+      html[data-night] { background: #0a0f22; color: #eef0fb; }
+      .boot { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
+      .boot img { width: 112px; height: 112px; animation: beat 1.6s ease-in-out infinite; }
+      @keyframes beat { 0%, 40%, 100% { transform: scale(1); } 12% { transform: scale(1.06); } 24% { transform: scale(1.02); } 30% { transform: scale(1.05); } }
+      @media (prefers-reduced-motion: reduce) { .boot img { animation: none; } }
+      /* Die vorab geladenen Schriften gleich benutzen (unsichtbar), damit Chrome nicht „preloaded but not used“ meldet, wenn der erste Datenabgleich dauert */
+      .boot .fw { position: absolute; opacity: 0; pointer-events: none; font: 400 1px Inter, sans-serif; }
+      .boot .fw b { font-weight: 600; }
+      .boot .fw i { font: normal 600 1px 'Inter Display', sans-serif; }
+    </style>
+    <script>
+      // Theme vor dem ersten Rendern setzen, damit nichts aufblitzt.
+      (function () {
+        try {
+          var p = JSON.parse(localStorage.getItem('training:prefs') || '{}');
+          var t = p.theme || 'dark';
+          if (t === 'system') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          var d = document.documentElement;
+          d.setAttribute('data-theme', t);
+          d.setAttribute('data-accent', p.accent || 'volt');
+          var m = document.querySelector('meta[name=theme-color]');
+          if (m) m.setAttribute('content', t === 'light' ? '#f2f3f6' : '#0a0d14');
+        } catch (e) {}
+      })();
+      // iPhone/iPad: Safari zoomt beim Antippen kleiner Eingabefelder hinein; danach lässt sich die ganze Seite
+      // seitlich verschieben. maximum-scale verhindert nur dieses automatische Zoomen – mit zwei Fingern
+      // zoomen bleibt auf iPhone und iPad möglich (Safari ignoriert die Sperre dafür).
+      (function () {
+        var ios = /iP(hone|od|ad)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        var m = document.querySelector('meta[name=viewport]');
+        if (ios && m) m.setAttribute('content', 'width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover');
+      })();
+    </script>
+    <script type="module" src="assets/app-IP6KMBD5.js"></script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot" role="status" aria-label="Wird geladen"><img src="icons/leben-herz.png" alt="" /><span class="fw" aria-hidden="true">a<b>a</b><i>a</i></span></div>
+    </div>
+    <noscript><p style="padding:24px;font-family:sans-serif">Diese Seite benötigt JavaScript. Bitte aktiviere JavaScript in deinem Browser.</p></noscript>
+  </body>
+</html>

@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 1024 1024"><clipPath id="fr"><rect width="1024" height="1024" rx="205"/></clipPath><g clip-path="url(#fr)">
+  <defs>
+    <radialGradient id="m-bg" cx="50%" cy="46%" r="72%">
+      <stop offset="0" stop-color="#1d1a1e"/>
+      <stop offset=".55" stop-color="#121216"/>
+      <stop offset="1" stop-color="#0a0b0e"/>
+    </radialGradient>
+    <radialGradient id="m-aura" cx="52%" cy="54%" r="44%">
+      <stop offset="0" stop-color="#8f1426" stop-opacity=".42"/>
+      <stop offset=".55" stop-color="#5a0b18" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#3a0710" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="m-body" cx="40%" cy="38%" r="68%" fx="36%" fy="30%">
+      <stop offset="0" stop-color="#c42639"/>
+      <stop offset=".3" stop-color="#951226"/>
+      <stop offset=".68" stop-color="#5f0817"/>
+      <stop offset="1" stop-color="#2e030c"/>
+    </radialGradient>
+    <radialGradient id="m-atrium" cx="40%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#a0203a"/>
+      <stop offset=".6" stop-color="#6a0d22"/>
+      <stop offset="1" stop-color="#360513"/>
+    </radialGradient>
+    <linearGradient id="m-tube" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c2283d"/>
+      <stop offset="1" stop-color="#7a0c1e"/>
+    </linearGradient>
+    <linearGradient id="m-ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d04a5c"/><stop offset=".5" stop-color="#8f1427"/><stop offset="1" stop-color="#3e0811"/></linearGradient>
+    <linearGradient id="m-rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff6b78" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ff7a85" stop-opacity=".9"/>
+    </linearGradient>
+    <filter id="m-b1" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="1.2"/></filter>
+    <filter id="m-b4" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="m-b8" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="m-b20" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="m-shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="26"/></filter>
+    <clipPath id="m-cb"><path d="M 352 398
+    C 300 404, 268 466, 282 532
+    C 290 578, 306 612, 330 642
+    C 384 734, 498 822, 640 860
+    C 684 872, 722 852, 740 815
+    C 782 744, 796 640, 774 560
+    C 758 500, 724 458, 680 440
+    C 630 420, 560 430, 500 418
+    C 450 408, 400 380, 352 398 Z"/></clipPath>
+    <linearGradient id="m-pfg" gradientUnits="userSpaceOnUse" x1="0" y1="440" x2="0" y2="512">
+      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="m-pfade" maskUnits="userSpaceOnUse" x="0" y="0" width="1100" height="1100"><rect width="1100" height="1100" fill="url(#m-pfg)"/></mask>
+    <filter id="m-grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/>
+      <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/>
+      <feComposite in2="SourceGraphic" operator="in"/>
+    </filter>
+    <mask id="m-c-svc" maskUnits="userSpaceOnUse" x="0" y="0" width="1100" height="1100"><path d="M 386 440 C 384 360, 382 290, 384 214" stroke="#fff" stroke-width="62" fill="none"/></mask><mask id="m-c-aorta" maskUnits="userSpaceOnUse" x="0" y="0" width="1100" height="1100"><path d="M 500 452 C 494 372, 500 300, 552 262 C 600 228, 668 236, 698 288 C 708 306, 712 326, 710 350" stroke="#fff" stroke-width="86" fill="none"/></mask><mask id="m-c-pulm" maskUnits="userSpaceOnUse" x="0" y="0" width="1100" height="1100"><path d="M 590 482 C 590 420, 606 384, 646 356 C 660 346, 672 340, 684 336" stroke="#fff" stroke-width="80" fill="none"/></mask><mask id="m-c-lpa" maskUnits="userSpaceOnUse" x="0" y="0" width="1100" height="1100"><path d="M 660 346 C 700 330, 744 328, 792 336" stroke="#fff" stroke-width="50" fill="none"/></mask><mask id="m-c-b0" maskUnits="userSpaceOnUse" x="0" y="0" width="1100" height="1100"><path d="M 536 268 C 520 210, 500 170, 478 128" stroke="#fff" stroke-width="42" fill="none"/></mask><mask id="m-c-b1" maskUnits="userSpaceOnUse" x="0" y="0" width="1100" height="1100"><path d="M 584 248 C 584 200, 584 160, 586 112" stroke="#fff" stroke-width="30" fill="none"/></mask><mask id="m-c-b2" maskUnits="userSpaceOnUse" x="0" y="0" width="1100" height="1100"><path d="M 630 252 C 640 210, 654 172, 676 132" stroke="#fff" stroke-width="34" fill="none"/></mask>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#m-bg)"/>
+  
+  
+  <g transform="translate(512 520) scale(1.2) translate(-532 -482)">
+    <!-- weicher Schatten unter dem Organ -->
+    <path d="M 352 398
+    C 300 404, 268 466, 282 532
+    C 290 578, 306 612, 330 642
+    C 384 734, 498 822, 640 860
+    C 684 872, 722 852, 740 815
+    C 782 744, 796 640, 774 560
+    C 758 500, 724 458, 680 440
+    C 630 420, 560 430, 500 418
+    C 450 408, 400 380, 352 398 Z" fill="#000" opacity=".55" filter="url(#m-shadow)" transform="translate(14 30)"/>
+    <!-- hintere Gefäße zuerst: Abgänge, Hohlvene, Aorta -->
+    
+    <g >
+    <path d="M 536 268 C 520 210, 500 170, 478 128" stroke="#8a1124" stroke-width="42" stroke-linecap="butt" fill="none"/>
+    <g mask="url(#m-c-b0)">
+      <path d="M 536 268 C 520 210, 500 170, 478 128" stroke="#2a0208" stroke-opacity=".75" stroke-width="37.800000000000004" fill="none" stroke-linecap="round" filter="url(#m-b8)" transform="translate(14.280000000000001 12.6)"/>
+      <path d="M 536 268 C 520 210, 500 170, 478 128" stroke="#d63c50" stroke-opacity=".85" stroke-width="17.64" fill="none" stroke-linecap="butt" filter="url(#m-b4)" transform="translate(-7.140000000000001 -7.140000000000001)"/>
+      <path d="M 536 268 C 520 210, 500 170, 478 128" stroke="#ffd2d6" stroke-opacity=".55" stroke-width="3.36" fill="none" stroke-linecap="butt" filter="url(#m-b1)" transform="translate(-10.92 -10.92)"/>
+    </g>
+    </g>
+    <g >
+    <path d="M 584 248 C 584 200, 584 160, 586 112" stroke="#8a1124" stroke-width="30" stroke-linecap="butt" fill="none"/>
+    <g mask="url(#m-c-b1)">
+      <path d="M 584 248 C 584 200, 584 160, 586 112" stroke="#2a0208" stroke-opacity=".75" stroke-width="27" fill="none" stroke-linecap="round" filter="url(#m-b8)" transform="translate(10.200000000000001 9)"/>
+      <path d="M 584 248 C 584 200, 584 160, 586 112" stroke="#d63c50" stroke-opacity=".85" stroke-width="12.6" fill="none" stroke-linecap="butt" filter="url(#m-b4)" transform="translate(-5.1000000000000005 -5.1000000000000005)"/>
+      <path d="M 584 248 C 584 200, 584 160, 586 112" stroke="#ffd2d6" stroke-opacity=".55" stroke-width="2.4" fill="none" stroke-linecap="butt" filter="url(#m-b1)" transform="translate(-7.800000000000001 -7.800000000000001)"/>
+    </g>
+    </g>
+    <g >
+    <path d="M 630 252 C 640 210, 654 172, 676 132" stroke="#8a1124" stroke-width="34" stroke-linecap="butt" fill="none"/>
+    <g mask="url(#m-c-b2)">
+      <path d="M 630 252 C 640 210, 654 172, 676 132" stroke="#2a0208" stroke-opacity=".75" stroke-width="30.6" fill="none" stroke-linecap="round" filter="url(#m-b8)" transform="translate(11.56 10.2)"/>
+      <path d="M 630 252 C 640 210, 654 172, 676 132" stroke="#d63c50" stroke-opacity=".85" stroke-width="14.28" fill="none" stroke-linecap="butt" filter="url(#m-b4)" transform="translate(-5.78 -5.78)"/>
+      <path d="M 630 252 C 640 210, 654 172, 676 132" stroke="#ffd2d6" stroke-opacity=".55" stroke-width="2.72" fill="none" stroke-linecap="butt" filter="url(#m-b1)" transform="translate(-8.84 -8.84)"/>
+    </g>
+    </g>
+    <g transform="translate(478 128) rotate(-28.64788975654116)">
+    <ellipse rx="21" ry="8.4" fill="#b3263a"/>
+    <ellipse rx="16" ry="4.4" fill="#2a0309"/>
+  </g><g transform="translate(586 112) rotate(1.1459155902616465)">
+    <ellipse rx="15" ry="6" fill="#b3263a"/>
+    <ellipse rx="10" ry="2" fill="#2a0309"/>
+  </g><g transform="translate(676 132) rotate(28.64788975654116)">
+    <ellipse rx="17" ry="6.800000000000001" fill="#b3263a"/>
+    <ellipse rx="12" ry="2.8000000000000007" fill="#2a0309"/>
+  </g>
+    
+    <g >
+    <path d="M 386 440 C 384 360, 382 290, 384 214" stroke="#6e0f26" stroke-width="62" stroke-linecap="butt" fill="none"/>
+    <g mask="url(#m-c-svc)">
+      <path d="M 386 440 C 384 360, 382 290, 384 214" stroke="#2a0208" stroke-opacity=".75" stroke-width="55.800000000000004" fill="none" stroke-linecap="round" filter="url(#m-b8)" transform="translate(21.080000000000002 18.599999999999998)"/>
+      <path d="M 386 440 C 384 360, 382 290, 384 214" stroke="#d63c50" stroke-opacity=".85" stroke-width="26.04" fill="none" stroke-linecap="butt" filter="url(#m-b4)" transform="translate(-10.540000000000001 -10.540000000000001)"/>
+      <path d="M 386 440 C 384 360, 382 290, 384 214" stroke="#ffd2d6" stroke-opacity=".55" stroke-width="4.96" fill="none" stroke-linecap="butt" filter="url(#m-b1)" transform="translate(-16.12 -16.12)"/>
+    </g>
+    </g>
+    <g transform="translate(384 214) rotate(1.1459155902616465)">
+    <ellipse rx="31" ry="12.4" fill="#b3263a"/>
+    <ellipse rx="26" ry="8.4" fill="#2a0309"/>
+  </g>
+    
+    <g >
+    <path d="M 500 452 C 494 372, 500 300, 552 262 C 600 228, 668 236, 698 288 C 708 306, 712 326, 710 350" stroke="#8a1124" stroke-width="86" stroke-linecap="butt" fill="none"/>
+    <g mask="url(#m-c-aorta)">
+      <path d="M 500 452 C 494 372, 500 300, 552 262 C 600 228, 668 236, 698 288 C 708 306, 712 326, 710 350" stroke="#2a0208" stroke-opacity=".75" stroke-width="77.4" fill="none" stroke-linecap="round" filter="url(#m-b8)" transform="translate(29.240000000000002 25.8)"/>
+      <path d="M 500 452 C 494 372, 500 300, 552 262 C 600 228, 668 236, 698 288 C 708 306, 712 326, 710 350" stroke="#d63c50" stroke-opacity=".85" stroke-width="36.12" fill="none" stroke-linecap="butt" filter="url(#m-b4)" transform="translate(-14.620000000000001 -14.620000000000001)"/>
+      <path d="M 500 452 C 494 372, 500 300, 552 262 C 600 228, 668 236, 698 288 C 708 306, 712 326, 710 350" stroke="#ffd2d6" stroke-opacity=".55" stroke-width="6.88" fill="none" stroke-linecap="butt" filter="url(#m-b1)" transform="translate(-22.36 -22.36)"/>
+    </g>
+    </g>
+    
+    <g >
+    <path d="M 660 346 C 700 330, 744 328, 792 336" stroke="#8a1124" stroke-width="50" stroke-linecap="butt" fill="none"/>
+    <g mask="url(#m-c-lpa)">
+      <path d="M 660 346 C 700 330, 744 328, 792 336" stroke="#2a0208" stroke-opacity=".75" stroke-width="45" fill="none" stroke-linecap="round" filter="url(#m-b8)" transform="translate(17 15)"/>
+      <path d="M 660 346 C 700 330, 744 328, 792 336" stroke="#d63c50" stroke-opacity=".85" stroke-width="21" fill="none" stroke-linecap="butt" filter="url(#m-b4)" transform="translate(-8.5 -8.5)"/>
+      <path d="M 660 346 C 700 330, 744 328, 792 336" stroke="#ffd2d6" stroke-opacity=".55" stroke-width="4" fill="none" stroke-linecap="butt" filter="url(#m-b1)" transform="translate(-13 -13)"/>
+    </g>
+    </g>
+    <g transform="translate(792 336) rotate(79.0681757280536)">
+    <ellipse rx="25" ry="10" fill="#b3263a"/>
+    <ellipse rx="20" ry="6" fill="#2a0309"/>
+  </g>
+    <!-- Körper -->
+    <path d="M 352 398
+    C 300 404, 268 466, 282 532
+    C 290 578, 306 612, 330 642
+    C 384 734, 498 822, 640 860
+    C 684 872, 722 852, 740 815
+    C 782 744, 796 640, 774 560
+    C 758 500, 724 458, 680 440
+    C 630 420, 560 430, 500 418
+    C 450 408, 400 380, 352 398 Z" fill="url(#m-body)"/>
+    <g clip-path="url(#m-cb)">
+      <path d="M 352 398 C 300 404, 268 466, 282 532 C 290 578, 306 612, 330 642 C 352 600, 372 540, 376 480 C 380 440, 372 410, 352 398 Z" fill="url(#m-atrium)" opacity=".9" filter="url(#m-b4)"/>
+      <!-- Randlicht rechts (linke Kammer), Rücklicht unten -->
+      <path d="M 792 520 C 814 650, 774 790, 702 872" stroke="#ff7480" stroke-width="30" stroke-opacity=".6" fill="none" filter="url(#m-b8)"/>
+      <path d="M 300 640 C 400 760, 520 850, 690 880" stroke="#1c0207" stroke-width="80" stroke-opacity=".7" fill="none" filter="url(#m-b20)"/>
+      <path d="M 296 600 C 360 720, 480 820, 640 872" stroke="#ff6d7a" stroke-width="10" stroke-opacity=".28" fill="none" filter="url(#m-b4)"/>
+      <!-- Furchen -->
+      <path d="M 566 440 C 546 560, 586 712, 664 838" stroke="#2c030c" stroke-width="26" stroke-opacity=".65" fill="none" filter="url(#m-b8)"/>
+      <path d="M 372 414 C 384 486, 372 566, 334 640" stroke="#2c030c" stroke-width="20" stroke-opacity=".55" fill="none" filter="url(#m-b8)"/>
+      
+      <!-- Verdeckung unter den Gefäßen, gerundete Oberkante -->
+      <path d="M 360 404 C 440 400, 520 430, 600 432 C 640 434, 680 442, 720 470" stroke="#1d0206" stroke-width="46" stroke-opacity=".6" fill="none" filter="url(#m-b8)"/>
+      <path d="M 300 470 C 320 420, 360 404, 400 400" stroke="#ff8f99" stroke-width="5" stroke-opacity=".35" fill="none" filter="url(#m-b1)"/>
+      <!-- Wärme von innen -->
+      <ellipse cx="560" cy="690" rx="170" ry="120" fill="#d0233a" opacity=".22" filter="url(#m-b20)"/>
+      <!-- feine organische Struktur -->
+      <path d="M 352 398
+    C 300 404, 268 466, 282 532
+    C 290 578, 306 612, 330 642
+    C 384 734, 498 822, 640 860
+    C 684 872, 722 852, 740 815
+    C 782 744, 796 640, 774 560
+    C 758 500, 724 458, 680 440
+    C 630 420, 560 430, 500 418
+    C 450 408, 400 380, 352 398 Z" fill="#fff" opacity=".07" filter="url(#m-grain)" style="mix-blend-mode:overlay"/>
+      <!-- Glanz: große weiche Fläche + scharfe Spitzlichter -->
+      <ellipse cx="450" cy="520" rx="120" ry="80" fill="#ff9aa3" opacity=".35" filter="url(#m-b20)" transform="rotate(-28 450 520)"/>
+      <ellipse cx="430" cy="500" rx="54" ry="22" fill="#ffe1e3" opacity=".55" filter="url(#m-b8)" transform="rotate(-38 430 500)"/>
+      <ellipse cx="412" cy="486" rx="17" ry="6" fill="#fff" opacity=".6" filter="url(#m-b1)" transform="rotate(-38 412 486)"/>
+      <path d="M 300 560 C 300 500, 330 440, 380 420" stroke="#ffc2c8" stroke-width="5" stroke-opacity=".45" fill="none" stroke-linecap="round" filter="url(#m-b1)"/>
+      <ellipse cx="700" cy="520" rx="34" ry="14" fill="#ffb3ba" opacity=".35" filter="url(#m-b4)" transform="rotate(30 700 520)"/>
+    </g>
+    <!-- linkes Herzohr -->
+    <path d="M 672 448 C 690 424, 716 414, 742 420 C 756 410, 776 420, 774 438 C 786 448, 780 470, 762 476 C 752 490, 734 488, 724 478 C 706 470, 688 460, 672 448 Z" fill="url(#m-atrium)"/>
+    <path d="M 686 444 C 706 426, 732 420, 750 428" stroke="#ff8f99" stroke-opacity=".5" stroke-width="5" fill="none" filter="url(#m-b1)"/>
+    <!-- Lungenarterienstamm vorn -->
+    <g mask="url(#m-pfade)"><path d="M 590 482 C 590 420, 606 384, 646 356 C 660 346, 672 340, 684 336" stroke="#000" stroke-opacity=".5" stroke-width="90" fill="none" filter="url(#m-b8)" transform="translate(12 10)"/></g>
+    
+    <g mask="url(#m-pfade)">
+    <path d="M 590 482 C 590 420, 606 384, 646 356 C 660 346, 672 340, 684 336" stroke="#8a1124" stroke-width="80" stroke-linecap="butt" fill="none"/>
+    <g mask="url(#m-c-pulm)">
+      <path d="M 590 482 C 590 420, 606 384, 646 356 C 660 346, 672 340, 684 336" stroke="#2a0208" stroke-opacity=".75" stroke-width="72" fill="none" stroke-linecap="round" filter="url(#m-b8)" transform="translate(27.200000000000003 24)"/>
+      <path d="M 590 482 C 590 420, 606 384, 646 356 C 660 346, 672 340, 684 336" stroke="#d63c50" stroke-opacity=".85" stroke-width="33.6" fill="none" stroke-linecap="butt" filter="url(#m-b4)" transform="translate(-13.600000000000001 -13.600000000000001)"/>
+      <path d="M 590 482 C 590 420, 606 384, 646 356 C 660 346, 672 340, 684 336" stroke="#ffd2d6" stroke-opacity=".55" stroke-width="6.4" fill="none" stroke-linecap="butt" filter="url(#m-b1)" transform="translate(-20.8 -20.8)"/>
+    </g>
+    </g>
+  </g>
+</g></svg>
