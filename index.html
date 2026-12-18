@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="de" data-theme="dark" data-accent="volt">
+<html lang="de" data-theme="dark" data-area="home">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Leben</title>
     <meta name="description" content="Training, Ernährung, Schlaf und persönliche Entwicklung" />
-    <meta name="theme-color" content="#0a0d14" />
+    <meta name="theme-color" content="#171a37" />
     <meta name="color-scheme" content="dark light" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -22,11 +22,11 @@
     <link rel="apple-touch-icon" sizes="180x180" href="icons/leben-apple-180.png" />
     <link rel="preload" href="fonts/inter-400.woff" as="font" type="font/woff" crossorigin />
     <link rel="preload" href="fonts/inter-600.woff" as="font" type="font/woff" crossorigin />
-    <link rel="preload" href="fonts/inter-display-600.woff" as="font" type="font/woff" crossorigin />
-    <link rel="stylesheet" href="assets/app-62e786f085.css" />
+    <link rel="preload" href="fonts/bricolage-latin-standard.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/app-c3eac96a09.css" />
     <style>
-      html { background: #0a0d14; color: #f2f4f8; }
-      html[data-theme='light'] { background: #f2f3f6; color: #11141a; }
+      html { background: #171a37; color: #f6f6fc; }
+      html[data-theme='light'] { background: #f4f5fe; color: #14162b; }
       html[data-night] { background: #0a0f22; color: #eef0fb; }
       .boot { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
       .boot img { width: 112px; height: 112px; animation: beat 1.6s ease-in-out infinite; }
@@ -35,7 +35,7 @@
       /* Die vorab geladenen Schriften gleich benutzen (unsichtbar), damit Chrome nicht „preloaded but not used“ meldet, wenn der erste Datenabgleich dauert */
       .boot .fw { position: absolute; opacity: 0; pointer-events: none; font: 400 1px Inter, sans-serif; }
       .boot .fw b { font-weight: 600; }
-      .boot .fw i { font: normal 600 1px 'Inter Display', sans-serif; }
+      .boot .fw i { font: normal 600 1px 'Bricolage Grotesque', sans-serif; }
     </style>
     <script>
       // Theme vor dem ersten Rendern setzen, damit nichts aufblitzt.
@@ -46,9 +46,8 @@
           if (t === 'system') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
           var d = document.documentElement;
           d.setAttribute('data-theme', t);
-          d.setAttribute('data-accent', p.accent || 'volt');
           var m = document.querySelector('meta[name=theme-color]');
-          if (m) m.setAttribute('content', t === 'light' ? '#f2f3f6' : '#0a0d14');
+          if (m) m.setAttribute('content', t === 'light' ? '#f4f5fe' : '#171a37');
         } catch (e) {}
       })();
       // iPhone/iPad: Safari zoomt beim Antippen kleiner Eingabefelder hinein; danach lässt sich die ganze Seite
@@ -60,7 +59,7 @@
         if (ios && m) m.setAttribute('content', 'width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover');
       })();
     </script>
-    <script type="module" src="assets/app-DCQN7GKK.js"></script>
+    <script type="module" src="assets/app-RWS2JO6C.js"></script>
   </head>
   <body>
     <div id="root">
