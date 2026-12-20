@@ -1,10 +1,10 @@
 /* Service Worker – macht die App offline nutzbar (z. B. im Gym ohne Empfang). */
-const VERSION = '98c22a1184';
+const VERSION = 'af06bd3912';
 const CACHE = `cache-${VERSION}`;
 const PRECACHE = [
   "./",
-  "./assets/app-1852971c3f.css",
-  "./assets/app-2ETZEMVF.js",
+  "./assets/app-8c8052f265.css",
+  "./assets/app-DFI7ZUOY.js",
   "./assets/scan-worker-2Y7J6V5L.js",
   "./fonts/bricolage-latin-ext-standard.woff2",
   "./fonts/bricolage-latin-standard.woff2",
@@ -60,7 +60,7 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     (async () => {
       const keys = await caches.keys();
-      // Offline-Videos der Videothek gehören dem Nutzer und überdauern jedes Update
+      // Offline-Videos der früheren Videothek (seit 10.4.3 entfernt) gehören dem Nutzer: nicht löschen
       await Promise.all(keys.filter((k) => k !== CACHE && k !== MEDIA && k !== GEO && !k.startsWith('leben-videothek') && !k.startsWith('leben-post')).map((k) => caches.delete(k)));
       await self.clients.claim();
     })(),
