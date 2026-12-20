@@ -1,10 +1,10 @@
 /* Service Worker – macht die App offline nutzbar (z. B. im Gym ohne Empfang). */
-const VERSION = 'af06bd3912';
+const VERSION = 'f2fda37cc9';
 const CACHE = `cache-${VERSION}`;
 const PRECACHE = [
   "./",
   "./assets/app-8c8052f265.css",
-  "./assets/app-DFI7ZUOY.js",
+  "./assets/app-NNQTRSOZ.js",
   "./assets/scan-worker-2Y7J6V5L.js",
   "./fonts/bricolage-latin-ext-standard.woff2",
   "./fonts/bricolage-latin-standard.woff2",
@@ -95,7 +95,8 @@ self.addEventListener('fetch', (event) => {
       (async () => {
         const cache = await caches.open(CACHE);
         try {
-          const response = await withTimeout(fetch(request), NAV_TIMEOUT_MS);
+          // am Browser-Zwischenspeicher vorbei (GitHub Pages erlaubt 10 Minuten): sonst startet nach einem Update noch die alte Seite
+          const response = await withTimeout(fetch(new Request(request, { cache: 'no-cache' })), NAV_TIMEOUT_MS);
           if (response.ok) cache.put('./', response.clone());
           return response;
         } catch {
