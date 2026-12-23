@@ -1,10 +1,10 @@
 /* Service Worker – macht die App offline nutzbar (z. B. im Gym ohne Empfang). */
-const VERSION = 'd1309f007d';
+const VERSION = '7bf927bc6b';
 const CACHE = `cache-${VERSION}`;
 const PRECACHE = [
   "./",
-  "./assets/app-PV6AECKM.js",
-  "./assets/app-d56511c457.css",
+  "./assets/app-KMAD7DII.js",
+  "./assets/app-dc408504f7.css",
   "./assets/scan-worker-2Y7J6V5L.js",
   "./fonts/bricolage-latin-ext-standard.woff2",
   "./fonts/bricolage-latin-standard.woff2",
@@ -125,6 +125,9 @@ self.addEventListener('fetch', (event) => {
 
   // Seitenaufrufe: zuerst Netz (für Updates), bei schlechtem Empfang sofort aus dem Cache.
   if (request.mode === 'navigate') {
+    // Nur die App selbst. Andere Dateien (z. B. der Kurzbefehl) lädt der Browser direkt, sonst lägen sie danach als Startseite im Cache
+    const home = new URL('./', self.location).pathname;
+    if (url.pathname !== home && url.pathname !== `${home}index.html`) return;
     event.respondWith(
       (async () => {
         const cache = await caches.open(CACHE);
