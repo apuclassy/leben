@@ -1,10 +1,10 @@
 /* Service Worker – macht die App offline nutzbar (z. B. im Gym ohne Empfang). */
-const VERSION = 'e822b98555';
+const VERSION = '6fc08032b5';
 const CACHE = `cache-${VERSION}`;
 const PRECACHE = [
   "./",
-  "./assets/app-2L3XNL3N.js",
-  "./assets/app-fe270d1594.css",
+  "./assets/app-QBYPJHVG.js",
+  "./assets/app-d56511c457.css",
   "./assets/scan-worker-2Y7J6V5L.js",
   "./fonts/bricolage-latin-ext-standard.woff2",
   "./fonts/bricolage-latin-standard.woff2",
@@ -34,6 +34,17 @@ const NAV_TIMEOUT_MS = 3500;
 /* Große, selten geänderte Dateien (Übungsbilder, 3D-Modell): nicht vorab, sondern beim ersten Ansehen speichern.
    Eigener Cache, der Updates überlebt – geänderte Dateien bekommen einen neuen Ordnernamen. */
 const MEDIA = 'media-v1';
+/* Die 3D-Figur (rund 1 MB) kommt gleich nach der Installation im Hintergrund, damit sie beim ersten Öffnen schon da ist. */
+const MEDIA_FILES = ["./media/3d3/figur-dunkel.webp","./media/3d3/figur-hell.webp","./media/3d3/koerper.bin"];
+
+async function precacheMedia() {
+  const cache = await caches.open(MEDIA);
+  const want = MEDIA_FILES.map((f) => new URL(f, self.location).href);
+  for (const url of want) if (!(await cache.match(url))) await cache.add(url);
+  // Frühere Fassungen der Figur werden nicht mehr gebraucht
+  const old = (await cache.keys()).filter((r) => /\/media\/3d\d*\//.test(r.url) && !want.includes(r.url));
+  await Promise.all(old.map((r) => cache.delete(r)));
+}
 /* Geographie: alle Flaggen schon bei der Installation speichern (echter Offline-Modus). Eigener Speicher, der nur
    bei geänderten Flaggen neu angelegt wird – unveränderte Flaggen werden bei Updates nicht erneut geladen. */
 const GEO = 'geo-2235cac12b';
@@ -84,6 +95,7 @@ self.addEventListener('activate', (event) => {
       await Promise.all(keys.filter((k) => k !== CACHE && k !== MEDIA && k !== GEO && k !== NUTRI && !k.startsWith('leben-videothek') && !k.startsWith('leben-post')).map((k) => caches.delete(k)));
       await self.clients.claim();
       // Erst nach der Übernahme und ohne darauf zu warten: Ein langsames Netz soll kein Update aufhalten
+      precacheMedia().catch(() => undefined);
       precacheNutri().catch(() => undefined);
     })(),
   );
