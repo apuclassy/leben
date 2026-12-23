@@ -1,10 +1,10 @@
 /* Service Worker – macht die App offline nutzbar (z. B. im Gym ohne Empfang). */
-const VERSION = '7d103259c8';
+const VERSION = '0e7f348493';
 const CACHE = `cache-${VERSION}`;
 const PRECACHE = [
   "./",
-  "./assets/app-IZ5O37R4.js",
-  "./assets/app-dc408504f7.css",
+  "./assets/app-438714928a.css",
+  "./assets/app-UTDJFPY6.js",
   "./assets/scan-worker-2Y7J6V5L.js",
   "./fonts/bricolage-latin-ext-standard.woff2",
   "./fonts/bricolage-latin-standard.woff2",
@@ -213,26 +213,6 @@ self.addEventListener('fetch', (event) => {
       } catch {
         return Response.error();
       }
-    })(),
-  );
-});
-
-// Tippen auf die Wecker-Benachrichtigung: vorhandenes Fenster nach vorne holen, sonst App öffnen.
-self.addEventListener('notificationclick', (event) => {
-  event.notification.close();
-  event.waitUntil(
-    (async () => {
-      const all = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
-      for (const c of all) {
-        if ('focus' in c) {
-          try {
-            return await c.focus();
-          } catch {
-            /* weiter */
-          }
-        }
-      }
-      return self.clients.openWindow ? self.clients.openWindow('./#/schlaf') : undefined;
     })(),
   );
 });
