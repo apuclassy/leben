@@ -1,10 +1,10 @@
 /* Service Worker – macht die App offline nutzbar (z. B. im Gym ohne Empfang). */
-const VERSION = '42cfd5d0bd';
+const VERSION = '539a38dfff';
 const CACHE = `cache-${VERSION}`;
 const PRECACHE = [
   "./",
-  "./assets/app-07fdc9b688.css",
-  "./assets/app-4VXB7DPM.js",
+  "./assets/app-04c20228c9.css",
+  "./assets/app-CCK3Z4AW.js",
   "./assets/scan-worker-2Y7J6V5L.js",
   "./fonts/bricolage-latin-ext-standard.woff2",
   "./fonts/bricolage-latin-standard.woff2",
@@ -20,7 +20,6 @@ const PRECACHE = [
   "./fonts/literata-latin-ext-400-italic.woff2",
   "./fonts/literata-latin-ext-500-normal.woff2",
   "./fonts/literata-latin-ext-600-normal.woff2",
-  "./icons/korn.png",
   "./icons/leben-192.png",
   "./icons/leben-512.png",
   "./icons/leben-apple-180.png",
