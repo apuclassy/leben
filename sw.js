@@ -1,10 +1,10 @@
 /* Service Worker – macht die App offline nutzbar (z. B. im Gym ohne Empfang). */
-const VERSION = 'c824ff202e';
+const VERSION = '835a6c9af1';
 const CACHE = `cache-${VERSION}`;
 const PRECACHE = [
   "./",
-  "./assets/app-8f6ee57cca.css",
-  "./assets/app-XPW76NFL.js",
+  "./assets/app-70864d3fb2.css",
+  "./assets/app-ZLWA55PO.js",
   "./assets/scan-worker-2Y7J6V5L.js",
   "./fonts/bricolage-latin-ext-standard.woff2",
   "./fonts/bricolage-latin-standard.woff2",
