@@ -6,7 +6,7 @@
     <title>Leben</title>
     <meta name="description" content="Training, Ernährung, Schlaf und persönliche Entwicklung" />
     <meta name="theme-color" content="#151832" />
-    <meta name="color-scheme" content="dark light" />
+    <meta name="color-scheme" content="dark" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -14,9 +14,9 @@
     <meta name="application-name" content="Leben" />
     <meta name="format-detection" content="telephone=no" />
     <meta name="robots" content="noindex" />
-    <meta name="app-version" content="13.5.0" />
-    <meta name="app-build" content="96e196a1df" />
-    <meta name="app-updated" content="2026-12-28T00:28:18.980Z" />
+    <meta name="app-version" content="13.6.0" />
+    <meta name="app-build" content="b3dafa2d53" />
+    <meta name="app-updated" content="2026-12-28T16:56:12.651Z" />
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="icons/leben-favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="icons/leben-favicon-32.png" sizes="32x32" type="image/png" />
@@ -26,10 +26,9 @@
     <link rel="preload" href="fonts/inter-400.woff" as="font" type="font/woff" crossorigin />
     <link rel="preload" href="fonts/inter-600.woff" as="font" type="font/woff" crossorigin />
     <link rel="preload" href="fonts/bricolage-latin-standard.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="assets/app-00bb841e42.css" />
+    <link rel="stylesheet" href="assets/app-11a9b4008a.css" />
     <style>
       html { background: #151832; color: #f6f6fc; }
-      html[data-theme='light'] { background: #f3f4fd; color: #14162b; }
       html[data-night] { background: #0a0f22; color: #eef0fb; }
       .boot { min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; }
       .boot img { width: 112px; height: 112px; animation: beat 1.6s ease-in-out infinite; }
@@ -41,18 +40,6 @@
       .boot .fw i { font: normal 600 1px 'Bricolage Grotesque', sans-serif; }
     </style>
     <script>
-      // Theme vor dem ersten Rendern setzen, damit nichts aufblitzt.
-      (function () {
-        try {
-          var p = JSON.parse(localStorage.getItem('training:prefs') || '{}');
-          var t = p.theme || 'dark';
-          if (t === 'system') t = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-          var d = document.documentElement;
-          d.setAttribute('data-theme', t);
-          var m = document.querySelector('meta[name=theme-color]');
-          if (m) m.setAttribute('content', t === 'light' ? '#f3f4fd' : '#151832');
-        } catch (e) {}
-      })();
       // iPhone/iPad: Safari zoomt beim Antippen kleiner Eingabefelder hinein; danach lässt sich die ganze Seite
       // seitlich verschieben. maximum-scale verhindert nur dieses automatische Zoomen – mit zwei Fingern
       // zoomen bleibt auf iPhone und iPad möglich (Safari ignoriert die Sperre dafür).
@@ -62,7 +49,7 @@
         if (ios && m) m.setAttribute('content', 'width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover');
       })();
     </script>
-    <script type="module" src="assets/app-24A54ZG3.js"></script>
+    <script type="module" src="assets/app-UTFYTIUU.js"></script>
   </head>
   <body>
     <div id="root">

@@ -1,10 +1,10 @@
 /* Service Worker – macht die App offline nutzbar (z. B. im Gym ohne Empfang). */
-const VERSION = '96e196a1df';
+const VERSION = 'b3dafa2d53';
 const CACHE = `cache-${VERSION}`;
 const PRECACHE = [
   "./",
-  "./assets/app-00bb841e42.css",
-  "./assets/app-24A54ZG3.js",
+  "./assets/app-11a9b4008a.css",
+  "./assets/app-UTFYTIUU.js",
   "./assets/scan-worker-2Y7J6V5L.js",
   "./fonts/bricolage-latin-ext-standard.woff2",
   "./fonts/bricolage-latin-standard.woff2",
@@ -35,7 +35,7 @@ const NAV_TIMEOUT_MS = 3500;
    Eigener Cache, der Updates überlebt – geänderte Dateien bekommen einen neuen Ordnernamen. */
 const MEDIA = 'media-v1';
 /* Die 3D-Figur (rund 1 MB) kommt gleich nach der Installation im Hintergrund, damit sie beim ersten Öffnen schon da ist. */
-const MEDIA_FILES = ["./media/3d3/figur-dunkel.webp","./media/3d3/figur-hell.webp","./media/3d3/koerper.bin"];
+const MEDIA_FILES = ["./media/3d3/figur-dunkel.webp","./media/3d3/koerper.bin"];
 
 async function precacheMedia() {
   const cache = await caches.open(MEDIA);
